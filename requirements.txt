@@ -1,0 +1,12 @@
+# Klasik modeller (src/siniflandirma.py)
+pandas
+scikit-learn==1.6.1
+
+# Notebook'un tamamı için (Google Colab'da çoğu hazır gelir)
+feedparser
+matplotlib
+transformers
+datasets
+accelerate
+torch
+gradio
